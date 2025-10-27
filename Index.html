@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KDA Student Achievements</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha384-k6RqeWeci5ZR/Lv4MR0sA0FfDOM1z4g5z5f5z5f5z5f5z5f5z5f5z5f5z5f5z5" crossorigin="anonymous">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="nav container" role="navigation" aria-label="Main Navigation">
+            <div class="nav-left" style="display:flex;align-items:center;gap:.75rem;">
+                <a href="#" class="logo" aria-label="KDA Achievememnents home">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"></svg>
+                        <path d="M22 5.9c-.7.3-1.4.5-2.2.6.8-.5 1.3-1.3 1.6-2.2-.8.5-1.7.9-2.6 1.2C17.8 4 16.5 3.5 15 3.5c-2.6 0-4.7 2.1-4.7 4.7 0 .4 0 .8.1 1.1C6.9 9.1 4 7.3 2.1 4.9c-.4.7-.6 1.5-.6 2.4 0 1.6.8 3.0 2.1 3.8-.6 0-1.2-.2-1.7-.5 0 1.9 1.4 3.5 3.3 3.9-.5.1-1 .2-1.5.1.4 1.2 1.5 2.1 2.8 2.1-1 .8-2.3 1.2-3.6 1.2-.2 0-.4 0-.6 0 1.3.8 2.9 1.3 4.6 1.3 5.5 0 8.5-4.6 8.5-8.6v-.4c.6-.4 1.1-1 1.5-1.6-.6.3-1.2.5-1.9.6z" fill="currentColor"/>
+                    </svg>
+                    KDA <span class="logo-sub">Achievements</span>
+                </a>
+            </div>
+
+            <div class="nav-center" style="flex:1;display:flex;justify-content:center;">
+                <form role="search" aria-label="Search achievements" style="width:100%;max-width:540px;">
+                    <label class="sr-only" for="site-search">Search</label>
+                    <div style="display:flex;align-items:center;background:rgba(255,255,255,.06);padding:.45rem .6rem;border-radius:999px;gap:.5rem;">
+                        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false" style="opacity:.9;">
+                            <path d="M21 21l-4.35-4.35" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                            <circle cx="11" cy="11" r="6" stroke="currentColor" stroke-width="2" fill="none"/>
+                        </svg>
+                        <input id="site-search" type="search" placeholder="Search achievements, students..." aria-label="Search achievements" style="background:transparent;border:0;outline:0;color:inherit;width:100%;padding:.25rem 0;">
+                    </div>
+                </form>
+            </div>
+
+            <div class="nav-right" style="display:flex;align-items:center;gap:.6rem;">
+                <button class="nav-toggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="Toggle menu">
+                    <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+
+                <ul id="primary-navigation" class="nav-list" data-open="false" style="display:flex;align-items:center;">
+                    <li><a href="#achievements" title="Achievements"></a>
+                        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15l-2 4h4l-2-4zm5-5a5 5 0 1 1-10 0 5 5 0 0 1 10 0z" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                        <span class="sr-only">Achievements</span>
+                    </a></li>
+
+                    <li><a href="#student-profiles" title="Student Profiles"></a>
+                        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm6 10H6a2 2 0 0 1-2-2v-1a5 5 0 0 1 5-5h6a5 5 0 0 1 5 5v1a2 2 0 0 1-2 2z" fill="currentColor"/></svg>
+                        <span class="sr-only">Student Profiles</span>
+                    </a></li>
+
+                    <li><a href="#gallery" title="Gallery"></a>
+                        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2v10h14V7H5zm2 2a1 1 0 1 1 0-2 1 1 0 0 1 0 2z" fill="currentColor"/></svg>
+                        <span class="sr-only">Gallery</span>
+                    </a></li>
+
+                    <li><a href="#news" title="News"></a>
+                        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 5v14H5V5h14zm0-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zm-7 3h5v4h-5V6zm0 6h5v2h-5v-2zm0 4h5v2h-5v-2zM6 6h5v2H6V6zm0 4h5v2H6v-2zm0 4h5v2H6v-2z" fill="currentColor"/></svg>
+                        <span class="sr-only">News</span>
+                    </a></li>
+
+                    <li><a href="#admin" class="nav-cta" title="Admin Login">Admin Portal</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <style>
+    .site-header { background: linear-gradient(90deg,#0f172a,#0b1220); color:#fff; box-shadow: 0 2px 8px rgba(2,6,23,.3); }
+    .container { max-width:1100px; margin:0 auto; padding:0 1rem; display:flex; align-items:center; }
+    .nav { display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:.75rem 0; }
+    .logo { font-weight:700; color:#fff; text-decoration:none; font-size:1.1rem; display:flex; align-items:center; gap:.4rem; }
+    .logo-sub { font-weight:400; opacity:.9; font-size:.9rem; }
+    .nav-toggle { background:transparent; border:0; color:#fff; display:none; padding:.4rem; cursor:pointer; }
+    .nav-list { list-style:none; display:flex; gap:1rem; margin:0; padding:0; align-items:center; }
+    .nav-list a { color:#dbeafe; text-decoration:none; padding:.45rem .6rem; border-radius:6px; transition:background .15s,color .15s; }
+    .nav-list a:hover { background:rgba(255,255,255,.04); color:#fff; }
+    .nav-cta { background:#fff; color:#0b1220; padding:.45rem .8rem; border-radius:6px; font-weight:600; }
+    .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+
+    @media (max-width:800px){
+        .nav-toggle { display:inline-flex; }
+        .nav-list { position:absolute; top:64px; right:1rem; flex-direction:column; background:linear-gradient(180deg,rgba(7,10,18,.98),rgba(8,12,22,.98)); padding:.75rem; border-radius:8px; box-shadow:0 8px 30px rgba(2,6,23,.6); display:none; min-width:200px; }
+        .nav-list[data-open="true"] { display:flex; }
+    }
+    </style>
+
+    <script>
+    
+    (function(){
+        var btn = document.querySelector('.nav-toggle');
+        var nav = document.getElementById('primary-navigation');
+        if(!btn || !nav) return;
+        btn.addEventListener('click', function(){
+            var expanded = btn.getAttribute('aria-expanded') === 'true';
+            btn.setAttribute('aria-expanded', String(!expanded));
+            nav.setAttribute('data-open', String(!expanded));
+        });
+      
+        nav.querySelectorAll('a').forEach(function(a){
+            a.addEventListener('click', function(){ 
+                btn.setAttribute('aria-expanded','false'); 
+                nav.setAttribute('data-open','false'); 
+            });
+        });
+    })();
+    </script>
+
+    <main>
+        <section id="hero">
+            <h1>Celebrating Student Excellence</h1>
+            <p>Discover and celebrate the outstanding achievements of KDA students</p>
+        </section>
+
+        <section id="achievements">
+            <h2>Recent Achievements</h2>
+            <div class="achievement-grid">
+   
+            </div>
+        </section>
+
+        <section id="featured-students">
+            <h2>Featured Students</h2>
+            <div class="student-profiles">
+             
+            </div>
+        </section>
+
+        <section id="gallery">
+            <h2>Photo & Video Gallery</h2>
+            <div class="gallery-grid">
+           </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 KDA Student Achievements. All rights reserved.</p>
+    </footer>
+</body>
+</html># KDA-problem
